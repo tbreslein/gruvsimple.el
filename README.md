@@ -7,9 +7,9 @@ A standalone dark Emacs theme with Gruvbox-ish colors.
 ### straight.el
 
 ```elisp
-(use-package gruvsimple
+(use-package gruvsimple-theme
   :straight (:host codeberg :repo "tbreslein/gruvsimple"
-             :files ("gruvsimple.el"))
+             :files ("gruvsimple-theme.el"))
   :demand t
   :config
   (load-theme 'gruvsimple t))

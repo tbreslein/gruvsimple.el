@@ -1,4 +1,4 @@
-;;; gruvsimple.el --- Gruvbox-ish dark theme -*- lexical-binding: t; -*-
+;;; gruvsimple-theme.el --- Gruvbox-ish dark theme -*- lexical-binding: t; -*-
 ;; Copyright (C) 2026  Tommy Breslein
 ;; Author: Tommy Breslein <https://codeberg.org/tbreslein>
 ;; Maintainer: Tommy Breslein <https://codeberg.org/tbreslein>
@@ -24,7 +24,7 @@
 
 ;;; Commentary:
 
-;; `gruvsimple' is a standalone dark theme with Gruvbox-ish colors.
+;; `gruvsimple-theme' is a standalone dark theme with Gruvbox-ish colors.
 ;; Load it with `load-theme' after the package is on your `load-path'.
 
 ;;; Code:
@@ -157,5 +157,5 @@
 
 (provide-theme 'gruvsimple)
 
-(provide 'gruvsimple)
-;;; gruvsimple.el ends here
+(provide 'gruvsimple-theme)
+;;; gruvsimple-theme.el ends here
