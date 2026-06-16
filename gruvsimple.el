@@ -1,4 +1,4 @@
-;;; gruvsimple-theme.el --- Gruvbox-ish dark theme -*- lexical-binding: t; -*-
+;;; gruvsimple.el --- Gruvbox-ish dark theme -*- lexical-binding: t; -*-
 ;; Copyright (C) 2026  Tommy Breslein
 ;; Author: Tommy Breslein <https://codeberg.org/tbreslein>
 ;; Maintainer: Tommy Breslein <https://codeberg.org/tbreslein>
@@ -60,10 +60,10 @@
              (secondary-selection ((t (:background ,bg-1))))
              (highlight ((t (:background ,bg-1))))
              (hl-line ((t (:background ,bg-1))))
-             (vertical-border ((t (:foreground ,bg-0))))
-             (window-divider ((t (:foreground ,bg-0))))
-             (window-divider-first-pixel ((t (:foreground ,bg-0))))
-             (window-divider-last-pixel ((t (:foreground ,bg-0))))
+             (vertical-border ((t (:foreground ,bg-3))))
+             (window-divider ((t (:foreground ,bg-3))))
+             (window-divider-first-pixel ((t (:foreground ,bg-3))))
+             (window-divider-last-pixel ((t (:foreground ,bg-3))))
              (line-number ((t (:foreground ,bg-3 :weight bold))))
              (line-number-current-line ((t (:foreground ,yellow :weight bold))))
              (fill-column-indicator ((t (:foreground ,bg-2))))
@@ -158,4 +158,4 @@
 (provide-theme 'gruvsimple)
 
 (provide 'gruvsimple)
-;;; gruvsimple-theme.el ends here
+;;; gruvsimple.el ends here
