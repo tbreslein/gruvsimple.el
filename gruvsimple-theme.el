@@ -74,7 +74,7 @@
              (link ((t (:foreground ,blue :underline t))))
              (button ((t (:foreground ,blue :underline t))))
              (link-visited ((t (:foreground ,magenta :underline t))))
-             (mode-line ((t (:foreground ,fg-0 :background ,bg-1 :box (:line-width 1 :color ,bg-3) :weight bold))))
+             (mode-line ((t (:foreground ,fg-0 :background ,bg-1 :box (:line-width 1 :color ,bg-3)))))
              (mode-line-inactive ((t (:foreground ,bg-3 :background ,bg-0 :box (:line-width 1 :color ,bg-3)))))
              (header-line ((t (:foreground ,fg-0 :background ,bg-0 :box nil))))
              (success ((t (:foreground ,green :weight bold))))
