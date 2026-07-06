@@ -85,7 +85,7 @@
              (tooltip ((t (:foreground ,fg-0 :background ,bg-1))))
              (trailing-whitespace ((t (:background ,red))))
              (font-lock-comment-face ((t (:foreground ,accent :slant italic))))
-             (font-lock-keyword-face ((t (:foreground ,fg-0 :weight bold))))
+             (font-lock-keyword-face ((t (:foreground ,cyan :weight bold))))
              (font-lock-function-name-face ((t (:foreground ,blue))))
              (font-lock-variable-name-face ((t (:foreground ,fg-0))))
              (font-lock-builtin-face ((t (:foreground ,blue :weight bold))))
